@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            background-color: #f0f8ff;
+            font-family: Arial, sans-serif;
+            color: #003366;
+        }
+
+        h1 {
+            text-align: center;
+            color: #004080;
+            font-size: 32px;
+        }
+
+        table {
+            background-color: #ffffff;
+            border: 2px solid #0066cc;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 0 auto;
+            width: 70%;
+            box-shadow: 0 0 10px #999;
+        }
+
+        td {
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        input[type="text"], 
+        input[type="email"],
+        input[type="date"],
+        input[type="number"],
+        input[type="password"],
+        select, 
+        textarea {
+            width: 95%;
+            padding: 8px;
+            border: 1px solid #0066cc;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        input[type="submit"], input[type="reset"] {
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover, input[type="reset"]:hover {
+            background-color: #004d99;
+        }
+
+        .section-title {
+            color: #004d99;
+            font-size: 20px;
+            text-decoration: underline;
+            background-color: #e6f2ff;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+    <form action="#" method="post">
+        <table>
+            <!-- Personal Details -->
+            <tr><td colspan="2" class="section-title">Personal Information</td></tr>
+            <tr>
+                <td>Full Name:</td>
+                <td><input type="text" name="fullname" placeholder="Enter your name" required></td>
+            </tr>
+            <tr>
+                <td>Email:</td>
+                <td><input type="email" name="email" placeholder="example@mail.com" required></td>
+            </tr>
+            <tr>
+                <td>Password:</td>
+                <td><input type="password" name="password" placeholder="Enter password"></td>
+            </tr>
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="male"> Male
+                    <input type="radio" name="gender" value="female"> Female
+                    <input type="radio" name="gender" value="other"> Other
+                </td>
+            </tr>
+            <tr>
+                <td>Date of Birth:</td>
+                <td><input type="date" name="dob"></td>
+            </tr>
+
+            <!-- Contact Info -->
+            <tr><td colspan="2" class="section-title">Contact Information</td></tr>
+            <tr>
+                <td>Mobile Number:</td>
+                <td><input type="number" name="mobile" placeholder="Enter 10-digit number"></td>
+            </tr>
+            <tr>
+                <td>Address:</td>
+                <td><textarea name="address" rows="3" placeholder="Enter your address"></textarea></td>
+            </tr>
+            <tr>
+                <td>City:</td>
+                <td>
+                    <select name="city">
+                        <option value="">--Select City--</option>
+                        <option>Mumbai</option>
+                        <option>Delhi</option>
+                        <option>Bangalore</option>
+                        <option>Chennai</option>
+                        <option>Pune</option>
+                    </select>
+                </td>
+            </tr>
+
+            <!-- Hobbies -->
+            <tr><td colspan="2" class="section-title">Hobbies</td></tr>
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" name="hobby" value="Reading"> Reading
+                    <input type="checkbox" name="hobby" value="Sports"> Sports
+                    <input type="checkbox" name="hobby" value="Music"> Music
+                    <input type="checkbox" name="hobby" value="Traveling"> Traveling
+                    <input type="checkbox" name="hobby" value="Drawing"> Drawing
+                </td>
+            </tr>
+
+            <!-- Health Information -->
+            <tr><td colspan="2" class="section-title">Health Information</td></tr>
+            <tr>
+                <td>Blood Group:</td>
+                <td>
+                    <select name="bloodgroup">
+                        <option value="">--Select--</option>
+                        <option>A+</option>
+                        <option>A-</option>
+                        <option>B+</option>
+                        <option>B-</option>
+                        <option>O+</option>
+                        <option>O-</option>
+                        <option>AB+</option>
+                        <option>AB-</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Any Allergies or Medical Condition:</td>
+                <td><textarea name="health" rows="3" placeholder="Mention if any"></textarea></td>
+            </tr>
+
+            <!-- Parents Information -->
+            <tr><td colspan="2" class="section-title">Parents Information</td></tr>
+            <tr>
+                <td>Father's Name:</td>
+                <td><input type="text" name="fathername" placeholder="Enter father's name"></td>
+            </tr>
+            <tr>
+                <td>Father's Occupation:</td>
+                <td><input type="text" name="fatherocc" placeholder="Enter father's occupation"></td>
+            </tr>
+            <tr>
+                <td>Mother's Name:</td>
+                <td><input type="text" name="mothername" placeholder="Enter mother's name"></td>
+            </tr>
+            <tr>
+                <td>Mother's Occupation:</td>
+                <td><input type="text" name="motherocc" placeholder="Enter mother's occupation"></td>
+            </tr>
+
+            <!-- Buttons -->
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
